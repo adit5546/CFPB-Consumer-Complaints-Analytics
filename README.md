@@ -1,6 +1,6 @@
 # CFPB Consumer Complaints Analytics
 
-An end-to-end SQL data analysis project utilizing the Consumer Financial Protection Bureau (CFPB) complaint dataset to identify customer pain points, uncover financial trends, assess business risks, and recommend data-driven, actionable solutions specifically for **American Express**.
+An end-to-end SQL data analysis project utilizing the Consumer Financial Protection Bureau (CFPB) complaint dataset of ~ 2,00,000 rows to identify customer pain points, uncover financial trends, assess business risks, and recommend data-driven, actionable solutions specifically for **American Express**.
 
 ---
 
